@@ -1,0 +1,33 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    
+}
+
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+#navbar{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+nav a{
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+    justify-content: space-evenly;
+}
+ 
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+
