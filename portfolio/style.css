@@ -30,4 +30,43 @@ nav{
     gap: 30px;
 }
 
+#fd{
+    display: inline-block;
+}
 
+img{
+    height: 200px;
+    width: 200px;
+    border-radius: 200px;
+    border-style: solid;
+    border-color: blue;
+}
+#pamg{
+    display: flex;
+    justify-content: space-around;
+    
+}
+#para, #img{
+    display: inline-block;
+    
+}
+#img{
+   margin-top: 40px;
+}
+#para{
+
+}
+
+#social-links a {
+    font-size: 35px;
+    margin: 10px;
+    color:  #E4405F;
+}
+
+#social-links a:hover {
+    color: rgb(21, 126, 246);
+}
+
+#github i{
+    color: black;
+}
