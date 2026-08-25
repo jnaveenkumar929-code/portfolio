@@ -1,23 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
 *{
     margin: 0px;
     padding: 0px;
+    font-family:'poppins',sans-serif;
 }
 
-body{
-    
+nav{
+    width: 100%;
+    position: sticky;
+    left: 0;
+    right: 0;
+    box-shadow: 0px 5px 8px rgba(4, 14, 19, 0.5);
+    z-index: 10;
 }
 
-h1{
-    font-family: 'Times New Roman', Times, serif;
-    font-weight: bold;
+.nav-link:hover{
+    border-bottom: 1px solid black;
 }
-#navbar{
-    padding: 10px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-   
-}
+
 nav a{
     color: green;
     text-decoration: none;
@@ -25,19 +25,16 @@ nav a{
     justify-content: space-evenly;
 }
  
-nav{
-    display: flex;
-    gap: 30px;
-}
+
 
 #fd{
     display: inline-block;
 }
 
 img{
-    height: 200px;
-    width: 200px;
-    border-radius: 200px;
+    height: 300px;
+    width: 300px;
+    border-radius: 300px;
     border-style: solid;
     border-color: blue;
 }
@@ -53,9 +50,6 @@ img{
 #img{
    margin-top: 40px;
 }
-#para{
-
-}
 
 #social-links a {
     font-size: 35px;
@@ -70,3 +64,60 @@ img{
 #github i{
     color: black;
 }
+
+.section-heading {
+    margin: 25px;
+    box-shadow: 5px 5px 10px grey;
+}
+
+.section-heading i {
+    font-size: 35px;
+    color: #0d6efd;
+    display: flex;
+    margin-bottom: 7px;
+}
+
+.section-heading h2 {
+    margin: 3;
+    font-size: 28px;
+    font-weight: 700px;
+}
+.education{
+    padding:30px;
+}
+.section-heading i{
+    font-size: 32px;
+    color: #0d6efd;
+    display: inline-block;
+}
+.section-heading h2{
+    font-size: 28px;
+    margin: 0;
+    display: inline-block;
+}
+
+.education-card{
+    padding: 30px;
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow: 0 40x 15px red;
+    margin-bottom: 50px;
+}
+
+.education-card h3{
+    font-size: 22px;
+}
+.education-card p{
+    font-size: 17px;
+}
+#edu{
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+#mygoal{
+    font-size: 50px;
+    display: inline-block;
+ }
+ #my goal{
+    display: inline-block;
+ }
